@@ -39,7 +39,7 @@ I developed a fully functional **JavaScript Quiz Application** that allows users
 ## 📬 Contact
 **👩‍💻 R. Lakshmi Kalyani**  
 📧 Email: lakshmikalyanirasamsetti@gmail.com  
-🔗 LinkedIn: ()
+🔗 LinkedIn: https://www.linkedin.com/posts/lakshmi-kalyani-rasamsetti-404920316_webdevelopment-javascript-css-activity-7358155971392651265-oSUl?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAFA58EQB57jB3kXyZhFizvrJ6xHXHu1_MQ4&utm_campaign=share_via
 
 ---
 
